@@ -1,0 +1,11 @@
+{
+  "decrypt": "cat part*.txt | base64 -d > project.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.enc -out project.zip -pass pass:[PASSWORD] && unzip project.zip",
+  "encryptedBytes": 9581040,
+  "encryptedSha256": "dadd4f2999434f086cb1354b5d058556dd10aabbf391ef635d8b8f77f86891d1",
+  "format": "openssl-aes-256-cbc-salt-pbkdf2-600000-base64-split",
+  "originalBytes": 9581020,
+  "originalFile": "enhance-procedural-trees-and-performance.zip",
+  "originalSha256": "9b1996992ea162230bb3a1dd8baa68d6b04b335fc90db9e90abdb0de30a7053d",
+  "partCount": 449,
+  "partPattern": "partNNN.txt"
+}
